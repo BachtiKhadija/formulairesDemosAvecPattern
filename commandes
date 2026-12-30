@@ -7,3 +7,15 @@ code formulaireHTMLCss
 clt+j 
 #créer un dépôt local 
 git init 
+# créer un dépot github
+#retourner au terminal de dépôt local 
+git add -A 
+git commit -m "message"
+git remote add origin  url 
+git push -u origin main 
+
+#aprés chaque modif 
+
+git add -A 
+git commit -m "message"
+git push 

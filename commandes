@@ -1,0 +1,9 @@
+mkdir  formulaireHTMLCss  #créer un dossier
+cd formulaireHTMLCss      #accéder au dossier
+code .                    #ouvrir le dossier avec vscode 
+# on peut remplacer les deux dérniéres lignes par 
+code formulaireHTMLCss
+#ouvrir le terminal 
+clt+j 
+#créer un dépôt local 
+git init 
